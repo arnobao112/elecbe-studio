@@ -1,7 +1,7 @@
-import { MainLayout } from './components/MainLayout'
+import { EditorLayout } from './components/EditorLayout'
 
 function App() {
-  return <MainLayout />
+  return <EditorLayout />
 }
 
 export default App
